@@ -1,0 +1,5 @@
+python-telegram-bot[job-queue]==21.9
+openai==1.54.0
+yfinance==0.2.48
+requests==2.32.3
+feedparser==6.0.11
